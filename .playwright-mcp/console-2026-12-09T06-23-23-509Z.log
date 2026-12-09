@@ -1,0 +1,12 @@
+[     258ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[   34824ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[   70454ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[   70456ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   71458ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   72463ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   73467ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   74469ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   75472ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   76475ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   77477ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   78481ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035

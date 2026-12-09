@@ -1,0 +1,299 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "B Barleen Kaur" [ref=e5] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=e6]: B
+        - text: Barleen Kaur
+      - navigation [ref=e7]:
+        - link "About" [ref=e8] [cursor=pointer]:
+          - /url: "#about"
+        - link "Skills" [ref=e9] [cursor=pointer]:
+          - /url: "#skills"
+        - link "Projects" [ref=e10] [cursor=pointer]:
+          - /url: "#projects"
+        - link "Experience" [ref=e11] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Education" [ref=e12] [cursor=pointer]:
+          - /url: "#education"
+        - link "Contact" [ref=e13] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Resume" [ref=e14] [cursor=pointer]:
+          - /url: ./Barleen-Kaur-Resume.pdf
+  - main [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Available for work
+        - heading "Hi, I’m Barleen Kaur. React Native Developer" [level=1] [ref=e21]: Hi, I’m Barleen Kaur.React Native Developer
+        - paragraph [ref=e22]: I build cross-platform mobile apps for iOS and Android, from matchmaking and booking apps to subscriptions, payments and real-time features.
+        - generic [ref=e23]:
+          - link "View my work" [ref=e24] [cursor=pointer]:
+            - /url: "#projects"
+          - link "Get in touch" [ref=e25] [cursor=pointer]:
+            - /url: "#contact"
+        - paragraph [ref=e26]: 📍 Chandigarh, India
+      - generic [aria-hidden] [ref=e27]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: My apps 👋
+          - generic [ref=e35]:
+            - generic [ref=e36]: Shipped to
+            - strong [ref=e37]: iOS + Android
+          - generic [ref=e39]:
+            - generic [ref=e41]: ResuMate
+            - generic [ref=e42]: Live
+          - generic [ref=e43]:
+            - generic [ref=e45]: CLPPER
+            - generic [ref=e46]: Live
+          - generic [ref=e47]:
+            - generic [ref=e49]: Stable Hand
+            - generic [ref=e50]: Live
+        - generic [ref=e51]: ⚛️ React Native
+        - generic [ref=e52]: 📱 iOS + Android
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - paragraph [ref=e56]: About me
+        - heading "Turning ideas into apps people love to use" [level=2] [ref=e57]
+        - paragraph [ref=e58]: I’m a React Native developer at One5 Lab, where I build cross-platform apps for iOS and Android. Before that I interned at ChicMic Studios, working on mobile UI, component-based architecture and state management with Redux Toolkit and Context API.
+        - paragraph [ref=e59]: I’ve worked on apps with subscriptions and in-app purchases, Google Pay and Apple Pay, social sign-in, video calling with Agora, maps with Mapbox, offline storage and real-time sync with Firebase. I hold an MCA from Panjab University and enjoy learning new technology and turning ideas into polished apps.
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - strong [ref=e62]: 0+
+          - generic [ref=e63]: Apps worked on
+        - generic [ref=e64]:
+          - strong [ref=e65]: "0"
+          - generic [ref=e66]: Apps live on App Store & Play Store
+        - generic [ref=e67]:
+          - strong [ref=e68]: 0st
+          - generic [ref=e69]: Rank in BCA, Panjab University
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - paragraph [ref=e73]: Skills
+        - heading "My toolkit" [level=2] [ref=e74]
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - heading "Languages" [level=3] [ref=e77]
+          - generic [ref=e78]:
+            - generic [ref=e79]: JavaScript
+            - generic [ref=e80]: TypeScript
+        - generic [ref=e81]:
+          - heading "Frameworks & State" [level=3] [ref=e82]
+          - generic [ref=e83]:
+            - generic [ref=e84]: React Native
+            - generic [ref=e85]: Redux Toolkit
+            - generic [ref=e86]: Redux Persist
+            - generic [ref=e87]: Context API
+            - generic [ref=e88]: Async Storage
+        - generic [ref=e89]:
+          - heading "Backend & Data" [level=3] [ref=e90]
+          - generic [ref=e91]:
+            - generic [ref=e92]: Firebase
+            - generic [ref=e93]: Firestore
+            - generic [ref=e94]: Realm
+            - generic [ref=e95]: Supabase
+            - generic [ref=e96]: Axios
+            - generic [ref=e97]: REST APIs
+            - generic [ref=e98]: Socket
+        - generic [ref=e99]:
+          - heading "Integrations" [level=3] [ref=e100]
+          - generic [ref=e101]:
+            - generic [ref=e102]: In-App Purchase
+            - generic [ref=e103]: Google Play Billing
+            - generic [ref=e104]: Apple Subscription
+            - generic [ref=e105]: Google Pay
+            - generic [ref=e106]: Apple Pay
+            - generic [ref=e107]: Google Login
+            - generic [ref=e108]: Apple Login
+            - generic [ref=e109]: Agora
+            - generic [ref=e110]: Mapbox
+            - generic [ref=e111]: Google Maps
+            - generic [ref=e112]: Notifications
+            - generic [ref=e113]: AI Integration
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - paragraph [ref=e117]: Projects
+        - heading "Selected work" [level=2] [ref=e118]
+        - paragraph [ref=e119]: A few apps I’ve designed, built and shipped.
+      - tablist [ref=e120]:
+        - tab "All" [selected] [ref=e121] [cursor=pointer]
+        - tab "Matchmaking" [ref=e122] [cursor=pointer]
+        - tab "Business" [ref=e123] [cursor=pointer]
+        - tab "Management" [ref=e124] [cursor=pointer]
+        - tab "Civic Tech" [ref=e125] [cursor=pointer]
+      - generic [ref=e126]:
+        - article [ref=e127]:
+          - generic [ref=e128]:
+            - img "ResuMate app icon" [ref=e130]
+            - generic [ref=e131]: Matchmaking
+          - generic [ref=e132]:
+            - heading "ResuMate" [level=3] [ref=e133]
+            - paragraph [ref=e134]: AI Matchmaking App
+            - paragraph
+            - list [ref=e135]:
+              - listitem [ref=e136]: ✓Resume sharing with an accept/reject flow
+              - listitem [ref=e137]: ✓Chat and calls unlock only after a successful call
+              - listitem [ref=e138]: ✓Free, Premium and Premium Plus plans
+            - generic [ref=e139]:
+              - generic [ref=e140]: React Native
+              - generic [ref=e141]: Firebase
+              - generic [ref=e142]: Redux Toolkit
+              - generic [ref=e143]: Agora
+              - generic [ref=e144]: Google Play Billing
+              - generic [ref=e145]: Apple Subscription
+            - generic [ref=e146]:
+              - link "App Store ↗" [ref=e147] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/resumate-app/id6754164064
+              - link "Play Store ↗" [ref=e148] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.resumate
+        - article [ref=e149]:
+          - generic [ref=e150]:
+            - generic [ref=e151]:
+              - img "CLPPER app icon" [ref=e152]
+              - img "CLPPER app icon" [ref=e153]
+            - generic [ref=e154]: Business
+          - generic [ref=e155]:
+            - heading "CLPPER" [level=3] [ref=e156]
+            - paragraph [ref=e157]: Barber App + Client App
+            - paragraph
+            - list [ref=e158]:
+              - listitem [ref=e159]: ✓Appointment management and working-hours setup
+              - listitem [ref=e160]: ✓Deep linking from links and notifications
+              - listitem [ref=e161]: ✓Apple and Google Sign-In
+            - generic [ref=e162]:
+              - generic [ref=e163]: React Native
+              - generic [ref=e164]: Redux Toolkit
+              - generic [ref=e165]: Async Storage
+              - generic [ref=e166]: Google Pay
+              - generic [ref=e167]: Apple Pay
+            - generic [ref=e168]:
+              - link "Barber · iOS ↗" [ref=e169] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/clpper-command-center/id6761515475
+              - link "Barber · Android ↗" [ref=e170] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.clpper_barber
+              - link "Client · iOS ↗" [ref=e171] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/clpper-for-customers/id6761515663
+              - link "Client · Android ↗" [ref=e172] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.clpper
+        - article [ref=e173]:
+          - generic [ref=e174]:
+            - img "Stable Hand app icon" [ref=e176]
+            - generic [ref=e177]: Management
+          - generic [ref=e178]:
+            - heading "Stable Hand" [level=3] [ref=e179]
+            - paragraph [ref=e180]: Horse Care Management
+            - paragraph
+            - list [ref=e181]:
+              - listitem [ref=e182]: ✓Horse profiles with health and therapy tracking
+              - listitem [ref=e183]: ✓Automated WhatsApp reminders and PDF export
+              - listitem [ref=e184]: ✓Sub-users, Therapist Directory and Admin Dashboard
+            - generic [ref=e185]:
+              - generic [ref=e186]: React Native
+              - generic [ref=e187]: iOS & Android
+              - generic [ref=e188]: Tiered Subscriptions
+            - generic [ref=e189]:
+              - link "App Store ↗" [ref=e190] [cursor=pointer]:
+                - /url: https://apps.apple.com/app/stablehand/id6805330794
+              - link "Play Store ↗" [ref=e191] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.stablehand.app
+        - article [ref=e192]:
+          - generic [ref=e193]:
+            - img "Nexda app icon" [ref=e195]
+            - generic [ref=e196]: Civic Tech
+          - generic [ref=e197]:
+            - heading "Nexda" [level=3] [ref=e198]
+            - paragraph [ref=e199]: Civic Intelligence Platform
+            - paragraph
+            - list [ref=e200]:
+              - listitem [ref=e201]: ✓Admin, Canvasser and Polling Agent roles
+              - listitem [ref=e202]: ✓Voter outreach and survey collection
+              - listitem [ref=e203]: ✓Polling station monitoring and analytics
+            - generic [ref=e204]:
+              - generic [ref=e205]: React Native
+              - generic [ref=e206]: TypeScript
+              - generic [ref=e207]: Redux Toolkit
+              - generic [ref=e208]: Redux Persist
+              - generic [ref=e209]: Axios
+        - article [ref=e210]:
+          - generic [ref=e211]:
+            - img "DELMONT International app icon" [ref=e213]
+            - generic [ref=e214]: Matchmaking
+          - generic [ref=e215]:
+            - heading "DELMONT International" [level=3] [ref=e216]
+            - paragraph [ref=e217]: Premium Matchmaking App
+            - paragraph
+            - list [ref=e218]:
+              - listitem [ref=e219]: ✓Profile discovery and matching
+              - listitem [ref=e220]: ✓In-app chat
+              - listitem [ref=e221]: ✓Trip-booking integration
+            - generic [ref=e222]: React Native
+            - generic [ref=e224]:
+              - link "App Store ↗" [ref=e225] [cursor=pointer]:
+                - /url: https://apps.apple.com/app/delmont-international/id6795102763
+              - link "Play Store ↗" [ref=e226] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.delmont
+    - generic [ref=e228]:
+      - generic [ref=e229]:
+        - paragraph [ref=e230]: Experience
+        - heading "Where I’ve worked" [level=2] [ref=e231]
+      - generic [ref=e232]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - generic [ref=e237]:
+              - heading "Junior React Native Developer" [level=3] [ref=e238]
+              - paragraph [ref=e239]: One5 Lab
+            - generic [ref=e240]: Jul 2025 — Present
+          - list [ref=e241]:
+            - listitem [ref=e242]: Developing cross-platform mobile applications using React Native.
+            - listitem [ref=e243]: "DELMONT International (ongoing): a premium matchmaking app with profile discovery, matching, chat and trip booking for real-world meetups."
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - heading "React Native Developer Intern" [level=3] [ref=e249]
+              - paragraph [ref=e250]: ChicMic Studios
+            - generic [ref=e251]: Jan 2025 — Jul 2025
+          - list [ref=e252]:
+            - listitem [ref=e253]: Built cross-platform apps with React Native, covering mobile UI design, component-based architecture, and state management with Redux Toolkit and Context API.
+            - listitem [ref=e254]: Used Firebase and Firestore for authentication and real-time sync, Realm for offline storage, and explored Supabase for cloud integration.
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - paragraph [ref=e258]: Education
+        - heading "Education & achievements" [level=2] [ref=e259]
+      - generic [ref=e260]:
+        - generic [ref=e261]:
+          - generic [ref=e263]:
+            - generic [ref=e264]:
+              - heading "Master of Computer Applications (MCA)" [level=3] [ref=e265]
+              - paragraph [ref=e266]: Panjab University, Chandigarh
+              - paragraph [ref=e267]: Dept. of Computer Science and Applications
+            - generic [ref=e268]: 2023 — 2025
+          - generic [ref=e270]:
+            - generic [ref=e271]:
+              - heading "Bachelor of Computer Applications (BCA)" [level=3] [ref=e272]
+              - paragraph [ref=e273]: Post Graduate Government College, Sector 11, Chandigarh
+              - paragraph [ref=e274]: Panjab University
+            - generic [ref=e275]: 2020 — 2023
+        - generic [ref=e276]:
+          - heading "Achievements" [level=3] [ref=e277]
+          - generic [ref=e278]:
+            - generic [ref=e279]: 🏆
+            - generic [ref=e280]:
+              - strong [ref=e281]: Roll of Honour
+              - generic [ref=e282]: First in BCA-6, Panjab University · May 2023
+          - generic [ref=e283]:
+            - generic [ref=e284]: 🏆
+            - generic [ref=e285]:
+              - strong [ref=e286]: Second in MCA
+              - generic [ref=e287]: Panjab University · May 2025
+    - generic [ref=e288]:
+      - generic [ref=e290]:
+        - paragraph [ref=e291]: Contact
+        - heading "Let’s build something together" [level=2] [ref=e292]
+        - paragraph [ref=e293]: Have an app idea or a role that fits? My inbox is always open.
+        - link "barleenkaur65@gmail.com" [ref=e294] [cursor=pointer]:
+          - /url: mailto:barleenkaur65@gmail.com
+        - generic [ref=e295]:
+          - link "LinkedIn" [ref=e296] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/barleen-kaur-85051a24b
+          - link "Resume" [ref=e299] [cursor=pointer]:
+            - /url: ./Barleen-Kaur-Resume.pdf
+        - paragraph [ref=e302]: 📍 Chandigarh, India
+      - generic [ref=e303]: © 2026 Barleen Kaur. Built with React.
