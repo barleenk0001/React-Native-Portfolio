@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { projects } from '../data.js';
 
-export default function Projects() {
+export default function Projects({ onSelect }) {
   const categories = useMemo(
     () => ['All', ...new Set(projects.map((p) => p.category).filter(Boolean))],
     []
@@ -34,7 +34,15 @@ export default function Projects() {
 
         <div className="projects reveal-group">
           {shown.map((p, i) => (
-            <article className="card project" key={active + p.title} style={{ '--i': i }}>
+            <article
+              className="card project"
+              key={active + p.title}
+              style={{ '--i': i }}
+              onClick={(e) => {
+                // store links and the details button handle their own clicks
+                if (!e.target.closest('a, button')) onSelect(projects.indexOf(p));
+              }}
+            >
               <div
                 className="project__cover"
                 style={{ '--a': p.accent[0], '--b': p.accent[1] }}
@@ -64,15 +72,16 @@ export default function Projects() {
                     <span className="tag tag--sm" key={t}>{t}</span>
                   ))}
                 </div>
-                {p.links.length > 0 && (
-                  <div className="project__links">
-                    {p.links.map((l) => (
-                      <a key={l.url} href={l.url} target="_blank" rel="noreferrer">
-                        {l.label} ↗
-                      </a>
-                    ))}
-                  </div>
-                )}
+                <div className="project__links">
+                  <button type="button" className="project__more" onClick={() => onSelect(projects.indexOf(p))}>
+                    View details →
+                  </button>
+                  {p.links.map((l) => (
+                    <a key={l.url} href={l.url} target="_blank" rel="noreferrer">
+                      {l.label} ↗
+                    </a>
+                  ))}
+                </div>
               </div>
             </article>
           ))}

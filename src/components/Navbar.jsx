@@ -16,6 +16,10 @@ export default function Navbar() {
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
+    if (!open) return;
+    const onKey = (e) => e.key === 'Escape' && setOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
   return (
@@ -27,12 +31,12 @@ export default function Navbar() {
         </a>
 
         <nav className={`nav__links ${open ? 'nav__links--open' : ''}`}>
-          {links.map((l) => (
-            <a key={l} href={`#${l.toLowerCase()}`} onClick={() => setOpen(false)}>
+          {links.map((l, i) => (
+            <a key={l} href={`#${l.toLowerCase()}`} onClick={() => setOpen(false)} style={{ '--i': i }}>
               {l}
             </a>
           ))}
-          <a href={profile.resumeUrl} target="_blank" rel="noreferrer" className="btn btn--small" onClick={() => setOpen(false)}>
+          <a href={profile.resumeUrl} target="_blank" rel="noreferrer" className="btn btn--small" onClick={() => setOpen(false)} style={{ '--i': links.length }}>
             Resume
           </a>
         </nav>

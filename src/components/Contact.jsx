@@ -1,5 +1,5 @@
 import { profile } from '../data.js';
-import VisitorCount from './VisitorCount.jsx';
+import SiteStats from './SiteStats.jsx';
 
 const icons = {
   LinkedIn: (
@@ -50,7 +50,7 @@ export default function Contact() {
       </div>
       <footer className="footer">
         <span>© {new Date().getFullYear()} {profile.name}. Built with React.</span>
-        <VisitorCount />
+        <SiteStats />
       </footer>
     </section>
   );
