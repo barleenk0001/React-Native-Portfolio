@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
@@ -17,6 +17,7 @@ export default function App() {
   useReveal();
   useSpotlight();
   const [selected, setSelected] = useState(null); // index into projects, or null
+  const closeProject = useCallback(() => setSelected(null), []);
   return (
     <>
       <ScrollProgress />
@@ -31,7 +32,7 @@ export default function App() {
         <Education />
         <Contact />
       </main>
-      <ProjectModal index={selected} onChange={setSelected} onClose={() => setSelected(null)} />
+      <ProjectModal index={selected} onClose={closeProject} />
     </>
   );
 }

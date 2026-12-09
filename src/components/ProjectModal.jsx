@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { projects } from '../data.js';
 
-// Detail panel for one app. `index` is the app's position in `projects`; null means closed.
-// Apps with `screens` get an image-only showcase of their phones; the others get a drawn
-// phone mockup next to their details.
+// Detail panel for one app: its screens on the left, its details on the right.
+// `index` is the app's position in `projects`; null means closed. Apps without `screens`
+// get a drawn phone mockup instead.
 
 // The app's real screens, side by side and overlapping. A plain screenshot (a string) is
 // shown inside a drawn phone frame; { src, framed: true } already includes its own phone.
@@ -94,44 +94,10 @@ function Details({ p }) {
   );
 }
 
-export default function ProjectModal({ index, onChange, onClose }) {
+export default function ProjectModal({ index, onClose }) {
   const closeBtn = useRef(null);
   const open = index !== null;
   const p = open ? projects[index] : null;
-
-  const [dir, setDir] = useState(0); // which way the last switch went, for the slide-in
-  const [dragX, setDragX] = useState(0);
-  const drag = useRef(null);
-
-  const step = (d) => {
-    setDir(d);
-    onChange((index + d + projects.length) % projects.length);
-  };
-
-  // Swipe (touch) or drag (mouse) sideways to switch apps.
-  const onPointerDown = (e) => {
-    if (e.target.closest('a, button') || (e.pointerType === 'mouse' && e.button !== 0)) return;
-    drag.current = { x: e.clientX, y: e.clientY, active: false };
-  };
-  const onPointerMove = (e) => {
-    const d = drag.current;
-    if (!d) return;
-    const dx = e.clientX - d.x;
-    if (!d.active) {
-      if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(e.clientY - d.y)) return;
-      d.active = true;
-      e.currentTarget.setPointerCapture(e.pointerId);
-    }
-    setDragX(dx);
-  };
-  const onPointerUp = (e) => {
-    const d = drag.current;
-    drag.current = null;
-    if (!d?.active) return;
-    const dx = e.clientX - d.x;
-    setDragX(0);
-    if (Math.abs(dx) > 70) step(dx < 0 ? 1 : -1);
-  };
 
   useEffect(() => {
     if (!open) return;
@@ -139,22 +105,14 @@ export default function ProjectModal({ index, onChange, onClose }) {
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     closeBtn.current?.focus();
+    const onKey = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
     return () => {
       document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKey);
       prevFocus?.focus?.();
     };
-  }, [open]);
-
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e) => {
-      if (e.key === 'Escape') onClose();
-      if (e.key === 'ArrowRight') step(1);
-      if (e.key === 'ArrowLeft') step(-1);
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
+  }, [open, onClose]);
 
   if (!open) return null;
 
@@ -168,39 +126,12 @@ export default function ProjectModal({ index, onChange, onClose }) {
         aria-modal="true"
         aria-label={p.title}
         onClick={(e) => e.stopPropagation()}
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
         style={{ '--a': p.accent[0], '--b': p.accent[1] }}
       >
         <button ref={closeBtn} className="pm__close" onClick={onClose} aria-label="Close">✕</button>
-
-        {/* key restarts the slide-in when switching apps; it follows the finger while dragging */}
-        <div
-          key={p.title}
-          className={`pm__slide ${dir > 0 ? 'pm__slide--next' : dir < 0 ? 'pm__slide--prev' : ''} ${dragX ? 'is-dragging' : ''}`}
-          style={dragX ? { transform: `translateX(${dragX * 0.6}px)`, opacity: 1 - Math.min(Math.abs(dragX) / 600, 0.4) } : undefined}
-        >
-          {showcase ? (
-            <Showcase p={p} />
-          ) : (
-            <div className="pm__body">
-              <div className="pm__visual"><DrawnPhone p={p} /></div>
-              <Details p={p} />
-            </div>
-          )}
-        </div>
-
-        <div className="pm__dots">
-          {projects.map((x, i) => (
-            <button
-              key={x.title}
-              className={i === index ? 'is-active' : ''}
-              onClick={() => { setDir(i > index ? 1 : -1); onChange(i); }}
-              aria-label={`Show ${x.title}`}
-            />
-          ))}
+        <div className="pm__layout">
+          {showcase ? <Showcase p={p} /> : <div className="pm__visual"><DrawnPhone p={p} /></div>}
+          <Details p={p} />
         </div>
       </div>
     </div>

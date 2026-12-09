@@ -1,0 +1,661 @@
+[    2231ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[    2293ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/hit/pf2bb6ceaaefbe/views:1
+[    2293ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[    2293ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[   10110ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[   10149ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/hit/pf2bb6ceaaefbe/views:1
+[   10149ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[   10149ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[   39850ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[   39852ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   40854ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   41858ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   42862ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   43865ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   44868ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   45870ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   46874ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   47880ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   48884ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   49887ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   50891ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   51895ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   52900ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   53905ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   54912ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   55916ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   56924ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   57931ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   58943ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   59952ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   60962ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   61973ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   62986ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   64029ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   65057ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   66086ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   67130ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   68212ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   69264ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   70313ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   71425ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   72502ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   73789ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   74975ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   76115ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   77380ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   78870ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   80419ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   82647ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   84196ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   85986ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   87633ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   90139ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   92897ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   96057ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[   98499ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  100640ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  104456ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  109136ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  111719ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  115452ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  120902ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  124418ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  126463ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  130244ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  135212ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  137881ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  140937ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  145213ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  147298ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  152044ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  155136ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  159307ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  162106ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  166928ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  172739ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  176686ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  182402ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  185693ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  191401ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  196250ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  201222ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  204845ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  207681ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  210292ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  216124ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  218696ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  223978ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  229145ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  233750ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  236553ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  238873ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  241157ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  244429ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  248780ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  252209ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  255511ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  261073ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  263152ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  266836ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  271450ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  277080ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  279570ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  285271ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  290435ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  296012ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  298235ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  301454ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  305646ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  310648ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  313457ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  318163ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  322189ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  325195ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  329256ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  334763ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  338062ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  342028ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  342049ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/hit/pf2bb6ceaaefbe/visitors:1
+[  342049ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  342049ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  347463ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  347488ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  347488ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  347489ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  360098ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  361103ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  362791ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  363804ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  364816ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  365829ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  366850ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  367857ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  368868ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  369903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  370929ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  371962ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  372976ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  374019ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  375085ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  376147ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  377177ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  378336ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  379469ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  380552ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  381656ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  382772ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  383903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  385213ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  386291ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  387456ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  388899ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  390262ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  391457ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  392740ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  394172ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  396283ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  398302ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  401717ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  404060ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  406356ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  408444ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  412508ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  416511ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  421636ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  425987ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  428014ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  433011ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  437669ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  442310ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  445495ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  450277ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  454343ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  458510ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  460894ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  465379ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  471296ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  474222ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  477386ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  482335ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  485508ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  487894ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  487908ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  487908ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  487908ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  493633ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  493652ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  493652ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  493653ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  576848ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  577606ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  579240ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  580785ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  582578ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  584102ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  585969ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  590714ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  593845ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  595992ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  600860ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  603738ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  604741ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  605746ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  606749ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  607755ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  608760ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  609764ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  610768ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  611773ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  612779ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  613786ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  614791ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  615797ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  616812ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  617826ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  618834ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  619853ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  620872ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  621890ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  622913ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  623958ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  624995ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  626029ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  627070ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  628147ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  629206ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  630240ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  631293ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  632447ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  633497ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  634602ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  635761ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  636979ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  638211ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  639400ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  640494ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  641773ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  643286ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  644735ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  646165ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  647786ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  649769ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  651173ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  652553ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  654312ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  656092ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  658371ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  660369ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  664603ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  667410ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  673246ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  677683ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  681307ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  683720ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  685886ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  690286ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  694157ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  698829ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  701677ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  705681ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  711619ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  711638ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  711638ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  711638ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  713241ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  713270ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  713271ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  713271ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  745919ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  745943ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  745943ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  745943ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  759440ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  761203ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  763269ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  768170ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  772916ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  776403ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  781873ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  783886ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  786062ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  789013ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  792553ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  797499ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  799779ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  802903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  808446ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  812280ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  816480ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  822420ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  825438ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  825453ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  825454ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  825454ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  836769ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  839896ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  842203ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  843216ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  844236ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  845247ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  846268ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  847302ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  848318ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  849345ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  850415ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  851461ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  852527ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  853590ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  854663ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  855763ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  856846ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  858053ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  859181ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  860594ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  862437ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  862453ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  862455ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  862455ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  866221ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  866242ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  866242ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  866243ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  878825ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  878828ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  879836ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  880843ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  881851ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  882859ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  883877ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  884899ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  885920ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  886939ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  887956ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  888979ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  889992ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  891009ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  892036ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  893051ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  894096ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  895108ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  896162ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  897229ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  898253ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  899319ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  900363ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  901441ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  902579ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  903670ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  904724ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  905795ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  906908ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  908020ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  909201ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  910399ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  911629ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  912906ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  914163ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  915429ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  916760ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  918646ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  918662ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  918663ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  918663ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  922283ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[  922302ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[  922302ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[  922302ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[  932918ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[  932939ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  933972ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  934998ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  936013ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  937040ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  938070ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  939096ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  940127ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  941186ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  942270ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  943325ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  944360ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  945393ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  946473ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  947529ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  948611ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  949652ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  950813ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  951934ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  953003ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  954162ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  955270ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  956311ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  957415ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  958566ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  959673ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  960987ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  962116ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  963362ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  964437ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  965612ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  967237ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  968853ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  970140ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  971630ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  972795ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  974253ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  975507ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  977062ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  979003ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  981220ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  983341ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  985329ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  986786ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  989029ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  992262ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  995610ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  997281ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[  999664ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1001868ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1003729ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1005984ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1009303ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1011796ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1016337ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1021479ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1027297ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1032690ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1035480ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1039274ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1044197ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1047636ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1050104ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1053285ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1057910ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1061153ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1063463ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1067006ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1071653ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1076336ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1076357ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1076357ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1076358ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1078585ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1078607ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1078607ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1078607ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1092367ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[ 1092456ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1093587ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1094720ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1096019ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1097114ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1098319ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1099397ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1100658ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1101963ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1103197ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1104733ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1106683ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1108695ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1110163ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1112120ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1115192ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1116899ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1119259ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1119277ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1119277ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1119277ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1123425ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1123451ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1123451ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1123451ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1134516ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[ 1134527ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1135546ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1136570ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1137597ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1138613ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1139679ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1140756ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1141783ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1142857ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1143903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1144937ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1146013ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1147152ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1148229ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1149303ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1150410ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1151734ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1151747ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1151750ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1151750ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1155635ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1155660ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1155660ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1155661ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1164959ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[ 1164969ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1165979ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1166999ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1168007ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1169029ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1170039ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1171062ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1172087ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1173128ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1174170ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1175213ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1176259ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1177289ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1178307ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1179339ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1180374ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1181434ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1182481ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1183515ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1184570ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1185617ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1186650ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1187703ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1188753ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1189836ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1190903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1192046ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1193132ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1194253ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1195336ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1196428ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1197562ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1198615ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1199679ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1200837ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1201894ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1202967ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1204095ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1205170ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1206253ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1207416ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1208501ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1209610ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1210693ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1211795ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1213056ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1214366ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1215486ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1216561ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1218108ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1218123ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1218123ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1218123ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1222086ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1222118ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1222118ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1222118ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1231137ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[ 1231157ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1232183ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1233216ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1234249ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1235266ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1236290ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1237317ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1238344ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1239429ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1240479ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1241521ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1242601ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1243648ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1244716ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1245749ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1246814ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1247867ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1248937ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1250098ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1251178ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1252311ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1253453ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1254553ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1255662ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1256781ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1257904ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1259006ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1260096ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1261178ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1262453ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1263687ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1264999ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1266132ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1267415ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1268727ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1269931ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1271212ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1272528ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1273962ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1275532ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1276664ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1277803ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1279253ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1281106ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1281120ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1281121ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1281121ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1285786ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=83fd1647:21607
+[ 1285819ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/visitors:1
+[ 1285820ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/resume:1
+[ 1285820ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://abacus.jasoncameron.dev/get/pf2bb6ceaaefbe/store:1
+[ 1297130ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5179/@vite/client:964
+[ 1297185ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1298217ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1299280ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1300337ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1301362ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1302429ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1303538ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1304691ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1305836ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1306929ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1307993ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1309154ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1310202ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1311286ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1312362ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1313452ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1314552ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1315679ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1316903ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1318162ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1319309ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1320507ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1321763ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1322965ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1324218ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1325491ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1326727ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1327975ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1329412ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1330705ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1331929ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1333163ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1334543ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1335760ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1337237ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1338933ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1340766ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1342456ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1344246ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1345654ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1347666ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1349599ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1351604ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1353750ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1356870ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1360286ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1363704ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1365593ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1369047ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1373617ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1377087ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1381614ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1387057ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035
+[ 1390294ms] [ERROR] WebSocket connection to 'ws://localhost:5179/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5179/@vite/client:1035

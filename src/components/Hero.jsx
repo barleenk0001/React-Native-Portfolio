@@ -8,7 +8,7 @@ export default function Hero() {
         <div className="hero__text">
           {profile.available && (
             <span className="pill">
-              <span className="dot" /> Available for work
+              <span className="dot" /> Open to new opportunities
             </span>
           )}
           <h1>
@@ -33,7 +33,7 @@ export default function Hero() {
           </picture>
           <div className="phone">
             <div className="phone__notch" />
-            <div className="phone__screen" style={{ '--a': '#6d5efc', '--b': '#a78bfa' }}>
+            <div className="phone__screen" style={{ '--a': '#0d9488', '--b': '#34d399' }}>
               <div className="mock__header">
                 <span>My apps 👋</span>
                 <span className="mock__avatar" />

@@ -38,9 +38,15 @@ export default function Projects({ onSelect }) {
               className="card project"
               key={active + p.title}
               style={{ '--i': i }}
-              onClick={(e) => {
-                // store links and the details button handle their own clicks
-                if (!e.target.closest('a, button')) onSelect(projects.indexOf(p));
+              role="button"
+              tabIndex={0}
+              aria-label={`View ${p.title}`}
+              onClick={() => onSelect(projects.indexOf(p))}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  onSelect(projects.indexOf(p));
+                }
               }}
             >
               <div
@@ -61,27 +67,7 @@ export default function Projects({ onSelect }) {
               <div className="project__body">
                 <h3>{p.title}</h3>
                 {p.subtitle && <p className="project__subtitle">{p.subtitle}</p>}
-                <p className="muted">{p.description}</p>
-                <ul className="project__highlights">
-                  {p.highlights.map((h) => (
-                    <li key={h}>{h}</li>
-                  ))}
-                </ul>
-                <div className="tags">
-                  {p.tech.map((t) => (
-                    <span className="tag tag--sm" key={t}>{t}</span>
-                  ))}
-                </div>
-                <div className="project__links">
-                  <button type="button" className="project__more" onClick={() => onSelect(projects.indexOf(p))}>
-                    View details →
-                  </button>
-                  {p.links.map((l) => (
-                    <a key={l.url} href={l.url} target="_blank" rel="noreferrer">
-                      {l.label} ↗
-                    </a>
-                  ))}
-                </div>
+                {/* highlights, tech and store links are in the detail panel */}
               </div>
             </article>
           ))}

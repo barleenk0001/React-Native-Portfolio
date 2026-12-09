@@ -25,8 +25,8 @@ export const profile = {
   socials: [
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/barleen-kaur-85051a24b' },
   ],
-  // Footer counters (free Abacus service): page views, Resume downloads and App Store /
-  // Play Store link clicks. The namespace is a random ID so it doesn't reveal anything
+  // Footer counters (free Abacus service): visitors (each browser once), Resume downloads
+  // and App Store / Play Store link clicks. The namespace is a random ID so it doesn't reveal anything
   // about you. Set to null to hide them.
   siteCounter: { namespace: 'pf2bb6ceaaefbe' },
 };

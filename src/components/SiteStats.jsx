@@ -5,7 +5,7 @@ const API = 'https://abacus.jasoncameron.dev';
 
 // What gets counted, and how each count is labelled in the footer.
 const COUNTERS = [
-  { key: 'views', icon: '👁', one: 'view', many: 'views' },
+  { key: 'visitors', icon: '👁', one: 'visitor', many: 'visitors' },
   { key: 'resume', icon: '⬇', one: 'resume download', many: 'resume downloads' },
   { key: 'store', icon: '📱', one: 'store click', many: 'store clicks' },
 ];
@@ -20,12 +20,26 @@ function call(action, key) {
     .catch(() => null);
 }
 
-// Shared across renders so React's dev double-render doesn't count a page view twice.
+// Each browser counts as one visitor: the first visit adds 1, refreshes and later visits
+// only read the count. (Counting per IP address would need a server.)
+const SEEN_KEY = 'portfolio-visitor-counted';
+function isNewVisitor() {
+  try {
+    if (localStorage.getItem(SEEN_KEY)) return false;
+    localStorage.setItem(SEEN_KEY, '1');
+    return true;
+  } catch {
+    return false; // storage blocked (e.g. private mode): just read the count
+  }
+}
+
+// Shared across renders so React's dev double-render doesn't count a visitor twice.
 let initial;
 function loadCounts() {
   if (!initial) {
+    const newVisitor = isNewVisitor();
     initial = Promise.all(
-      COUNTERS.map(({ key }) => call(key === 'views' ? 'hit' : 'get', key))
+      COUNTERS.map(({ key }) => call(key === 'visitors' && newVisitor ? 'hit' : 'get', key))
     ).then((values) => Object.fromEntries(COUNTERS.map(({ key }, i) => [key, values[i]])));
   }
   return initial;
